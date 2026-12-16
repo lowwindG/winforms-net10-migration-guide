@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- .NET 8 and 9 left support on 2026-11-10. .NET 10 is the LTS release (supported to 2028-11). -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>EquipmentMonitor</RootNamespace>
+    <AssemblyName>EquipmentMonitor</AssemblyName>
+
+    <!-- Keep the old app's bitness. Change to x64/AnyCPU only after every native/vendor DLL is checked. -->
+    <PlatformTarget>x86</PlatformTarget>
+
+    <!-- Keep behavior close to the .NET Framework app first; turn these on later, one at a time. -->
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+
+    <!-- Old AssemblyInfo.cs was deleted; the SDK generates these attributes instead. -->
+    <Version>1.0.0</Version>
+    <Product>EquipmentMonitor</Product>
+    <Copyright>Sample</Copyright>
+
+    <!-- Lets this Windows-only project build on Linux/macOS CI. Harmless on Windows. -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- System.IO.Ports is no longer part of the framework: it ships as a NuGet package. -->
+    <PackageReference Include="System.IO.Ports" Version="10.0.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Settings.settings keeps working; this keeps the designer regenerating Settings.Designer.cs. -->
+    <None Update="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+
+</Project>
