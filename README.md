@@ -51,11 +51,7 @@ dotnet build
 
 ## The full edition
 
-The full edition covers what usually stops a migration halfway: 32-bit vendor DLLs
-and COM/ActiveX controls, the out-of-process designer and third-party controls,
-BinaryFormatter in `.resx` files, installers (`.vdproj`, ClickOnce → WiX/Inno Setup/MSIX),
-moving shared libraries one at a time, and a review checklist for changes made by
-an AI agent. *(Link to be added.)*
+A more detailed paid edition is in preparation.
 
 ## License
 
