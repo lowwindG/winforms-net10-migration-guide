@@ -59,4 +59,5 @@ an AI agent. *(Link to be added.)*
 
 ## License
 
-*(To be decided before publishing.)*
+- **Sample code** (`samples/`): [MIT License](LICENSE). Use it however you like, including in commercial projects.
+- **Guide text** (README files and `guide/`): [CC BY-NC 4.0](LICENSE-docs). You may share and adapt it with credit, but not for commercial purposes.
