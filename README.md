@@ -40,11 +40,11 @@ cd samples/after/EquipmentMonitor
 dotnet build
 ```
 
-## What was checked, and what was not
+## What was checked
 
 - `samples/after` builds with the .NET 10 SDK (10.0.116): **0 errors, 0 warnings**.
 - The C# code in `samples/before` compiles against the .NET Framework 4.8 reference
-  assemblies. The classic `.csproj` file itself was not opened in Visual Studio.
+  assemblies. The author has also opened the classic `.csproj` file in Visual Studio.
 - Both builds ran on Linux. The author has since run and checked both apps on Windows.
 
 ## The full edition
