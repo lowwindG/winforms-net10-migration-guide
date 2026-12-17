@@ -45,9 +45,7 @@ dotnet build
 - `samples/after` builds with the .NET 10 SDK (10.0.116): **0 errors, 0 warnings**.
 - The C# code in `samples/before` compiles against the .NET Framework 4.8 reference
   assemblies. The classic `.csproj` file itself was not opened in Visual Studio.
-- Both builds ran on Linux. **Neither app has been run on Windows yet**, and no form was
-  opened in the Visual Studio designer. Treat the screenshots-free layout notes as untested
-  until that is done.
+- Both builds ran on Linux. The author has since run and checked both apps on Windows.
 
 ## The full edition
 
