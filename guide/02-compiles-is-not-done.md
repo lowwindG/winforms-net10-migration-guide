@@ -78,6 +78,8 @@ so the main app can move to 64-bit.
 - [ ] Every form opens in the Visual Studio designer.
 - [ ] Every form opens at run time at 100% and 150% display scaling.
 - [ ] Every hardware path was exercised with the real device (or a simulator).
+- [ ] The old and new builds ran side by side on the same scenarios, and their outputs match
+      (screen values, logs, saved files, data sent to devices).
 - [ ] Settings are saved and read back after a restart.
 - [ ] The installer installs the .NET 10 Desktop Runtime, or the app is published self-contained.
 - [ ] Logs from a full shift (or a full test run) show no new exceptions.
